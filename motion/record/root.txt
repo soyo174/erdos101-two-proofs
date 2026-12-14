@@ -1,0 +1,2 @@
+Erdos101.erdos_101 : (fun n => ↑(Erdos101.numLinesWithFourPointMax n)) =o[Filter.atTop] fun n => ↑n ^ 2
+'Erdos101.erdos_101' depends on axioms: [propext, Classical.choice, Quot.sound]

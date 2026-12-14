@@ -1,0 +1,20 @@
+FormalConjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+1b7c8c49cb8dc15756ab15a59bda45f9b13e11befa3162e47b41126238b0dc25 FormalConjectures/ErdosProblems/101.lean
+literal match for definition and exact statement, modulo theorem attributes
+namespace Erdos101
+
+open EuclideanGeometry Filter Asymptotics
+
+/--
+The maximum number of lines containing exactly $4$ points among all sets $S$ of $n$
+points in $\mathbb{R}^2$ satisfying the condition that no five points are collinear.
+-/
+noncomputable def numLinesWithFourPointMax (n : ℕ) : ℕ :=
+  sSup {((linesWithPointsFor 4 S).ncard)| (S : Set ℝ²)
+    (_ : S.ncard = n) (_ : S.Finite) (_ : NonCollinearFor 5 S)}
+theorem erdos_101 : (fun n => (numLinesWithFourPointMax n : ℝ)) =o[atTop] (fun n => (n : ℝ)^2)
+1a178d9e4f78193648101365c015e3c3e72491f4a34aa8080c691b5c4bd2e07e FormalConjecturesForMathlib/Data/Set/Triplewise.lean
+10b10705c67612109efd0533e92f5b96d0d41f84c2497bd464dc4a56d86efc63 FormalConjecturesForMathlib/Data/Sym/Sym2.lean
+16ed84f52b7486c493d268730d593fef7fc4a328a7b613b3eef3c34601804677 FormalConjecturesForMathlib/Geometry/2d.lean
+c08edfee32880c80c6e1454b723504e48430378bb7b2d8956d8e7d9b7e57ceb7 FormalConjecturesForMathlib/Geometry/Metric.lean
+e47a656f3d95587502dac7f039754cc4941fb8c54cc3d7b7c2c4f66783e88516 FormalConjecturesForMathlib/Logic/Equiv/Fin/Rotate.lean

@@ -1,0 +1,14 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")"
+lean --version | grep -F 4.33.1
+export LEAN_PATH="$PWD/obj:$(find "$PWD/pins/.lake/packages" -type d -path '*/.lake/build/lib/lean'|paste -sd:)"
+export LEAN_NUM_THREADS=1
+mkdir -p audit
+lean --version |tee audit/version.txt
+python3 Validate.py
+lean -j1 -DwarningAsError=true --run LocalReplay.lean "$PWD/obj" audit/order.txt >audit/replay.log 2>&1 || { tail -20 audit/replay.log; exit 1; }
+tail -2 audit/replay.log
+leanchecker --verbose ErdosGeometry101 2>&1 | tee audit/official-root.log
+lean -j1 -DwarningAsError=true Declarations.lean >audit/reachable.log 2>&1 || { tail -20 audit/reachable.log; exit 1; }
+grep -E "axioms|AXIOM|TOTAL|DEAD" audit/reachable.log
