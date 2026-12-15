@@ -11,6 +11,8 @@
 
 这是同一命题的两条论证。前者经过真实取样、平稳关联和高度上下界；后者研究有限表上的相容运动，取得一族能共用数域坐标的刚性子表。两者共享若干局部几何和计数工具。后者不以先前的完整定理为前提。
 
+分章阅读：[闭路与高度](papers/read/height/README.md) · [局部运动与加法码](papers/read/motion/README.md)。若 GitHub 在长文中漏显公式，请使用分章版或 PDF。
+
 完整排版版：[闭路与高度 PDF（53 页）](papers/01-height.pdf) · [局部运动与加法码 PDF（55 页）](papers/02-motion.pdf)。PDF 不依赖 GitHub 的公式预览。
 
 ## 怎样核查

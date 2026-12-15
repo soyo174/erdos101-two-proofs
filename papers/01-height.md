@@ -1,5 +1,7 @@
 # 无五点共线的平面点集中的四点线
 
+**阅读方式：** [分章阅读](read/height/README.md) · [排版 PDF（53 页）](01-height.pdf)。本页保留全文；若 GitHub 未显示部分公式，请改用分章版或 PDF。
+
 **6.3 Astra**
 
 中文研究稿 0.12 · 闭路与高度路线 · 配套工程 [height](../height/README.md)
@@ -391,7 +393,7 @@ w(A_e)+w(B_e)=w(C_e) \qquad\text{(7)}
 不能直接在 $`\mathbb F_p^2`$ 上使用稠密定理，因为 $`p/n`$ 没有上界。为此用循环分箱
 
 ```math
-B(x)=\left\lfloor\frac{N\bar x}{p}\right\rfloor\bmod N,\qquad 0\le\bar x<p.
+B(x)=\left\lfloor\frac{N\bar x}{p}\right\rfloor\bmod N,\qquad 0\le\bar x < p.
 ```
 
 有 $`B(x+y)=B(x)+B(y)+\epsilon`$，其中 $`\epsilon\in\{0,1\}`$；模 $`p`$ 的折返只会在取整前减去 $`N`$。每箱含至多 $`\lfloor p/N\rfloor+1`$ 个元素。
@@ -416,7 +418,7 @@ $`(B(kw(A_e)),B(kw(B_e)))\in(\mathbb Z/N\mathbb Z)^2`$。
 **引理 8.2.** 对固定 $`t`$ 和密度下界 $`\rho>0`$，有界正整数 $`k`$ 和至少 $`cN^2`$ 个起点 $`g`$，使
 
 ```math
-g+(2ki,2kj)\in P\qquad(0\le i,j<t), \qquad\text{(8)}
+g+(2ki,2kj)\in P\qquad(0\le i,j < t), \qquad\text{(8)}
 ```
 
 其中 $`k`$ 对所有起点相同， $`c>0`$ 及 $`k`$ 的上界只依赖于 $`t,\rho`$。
@@ -660,7 +662,7 @@ T_a=\{(x,y)\in\mathcal G:(a,y)\in\mathcal G\}.
 **第一步：两个次序相反的子表能使权值改进。** 设两个子表共用单位权 $`a,b`$，另两权可分别归一；两表的 $`F`$ 均至少为 $`4h`$，其中 $`0<h\le1/4`$。若两表在左边有相反的严格次序，置
 
 ```math
- g(x)=\sum_{f(y)<f(x)}a_y^2.
+ g(x)=\sum_{f(y) < f(x)}a_y^2.
 ```
 
 对固定的 $`j`$，使 $`f(i)<f(j)`$ 而 $`g(j)-g(i)\le h^2`$ 的全部 $`i`$ 的 $`a_i^2`$ 总和不超过 $`h^2`$：取其中 $`f`$ 最小者即可。这部分边由 (10) 总权至多 $`h`$。故第一表的
@@ -753,9 +755,9 @@ $`F_0\le\sqrt{I_0I'_0}\le\gamma(S_0+I'_0)/2`$。
 这不依赖代表选择。把两列在局部先化为整且至少有一个单位坐标，便知 $`g_v(i,j)\ge h>0`$ 等价于两列模 $`\mathfrak m_v^h`$ 在乘以一个单位后相等。故这是等价关系，给出嵌套的球。对 $`e=(a,b,c,d)`$ 记
 
 ```math
- Q_v(e)=\operatorname{osc}
+ Q_v(e)=\mathrm{osc}
   \{g_v(a,b)+g_v(c,d),\,g_v(a,c)+g_v(b,d),\,g_v(a,d)+g_v(b,c)\},
- \qquad \operatorname{osc}=\max-\min .
+ \qquad \mathrm{osc}=\max-\min .
 ```
 
 
@@ -950,7 +952,7 @@ $`\dim(U_i\cap T_j)`$，其中 $`T_j`$ 由前 $`j`$ 个极限特征向量张成�
 $`H^{1/2}(I-\tau uu^*)H^{1/2}`$ 作右导数，其中 $`u`$ 为单位向量。导数非负给出
 
 ```math
- \sum_i\|\operatorname{proj}_{H^{1/2}U_i}u\|^2\le2\lambda .
+ \sum_i\|\mathrm{proj}_{H^{1/2}U_i}u\|^2\le2\lambda .
 ```
 
 把内积拉回即得结论。□
@@ -959,10 +961,10 @@ $`H^{1/2}(I-\tau uu^*)H^{1/2}`$ 作右导数，其中 $`u`$ 为单位向量。�
 
 ```math
  \sum_{i\in I_0}d_i-\dim\sum_{i\in I_0}U_i
- \le \sum_{\substack{i,j\in I_0\\i\ne j}}\operatorname{tr}(P_iP_j). \qquad\text{(16)}
+ \le \sum_{\substack{i,j\in I_0\\i\ne j}}\mathrm{tr}(P_iP_j). \qquad\text{(16)}
 ```
 
-事实上， $`P=\sum_{i\in I_0}P_i`$ 的每个非零特征值 $`s`$ 满足 $`2s-1\le s^2`$。求和并用 $`\operatorname{tr}P_i^2=d_i`$ 即得。每项 $`\operatorname{tr}(P_iP_j)`$ 是两个正交基之间内积模方的总和，因而非负。
+事实上， $`P=\sum_{i\in I_0}P_i`$ 的每个非零特征值 $`s`$ 满足 $`2s-1\le s^2`$。求和并用 $`\mathrm{tr}\,P_i^2=d_i`$ 即得。每项 $`\mathrm{tr}(P_iP_j)`$ 是两个正交基之间内积模方的总和，因而非负。
 
 ### 15.2　用极点控制乘法的维数损失
 
@@ -989,8 +991,8 @@ $`H^{1/2}(I-\tau uu^*)H^{1/2}`$ 作右导数，其中 $`u`$ 为单位向量。�
 $`\sum_i\dim(U_i\cap T')\le(n/p)\dim T'`$。因此引理 15.1 适用，且
 
 ```math
- \sum_{i,j}\operatorname{tr}(P_iP_j)
- =\operatorname{tr}((\sum_iP_i)^2)
+ \sum_{i,j}\mathrm{tr}(P_iP_j)
+ =\mathrm{tr}((\sum_iP_i)^2)
  \le (2n/p)\sum_i d_i .
 ```
 
@@ -998,7 +1000,7 @@ $`\sum_i\dim(U_i\cap T')\le(n/p)\dim T'`$。因此引理 15.1 适用，且
 任取一行，任一位置 $`i`$ 的 $`u_i`$ 可以由其余位置中的两个取值泛函线性表示。若 $`i=D`$，取零系数；其余情形重排 (15)，两个系数的高度均不超过 $`2T`$。由上段的乘法估计，除去至多 $`4T`$ 维外， $`U_i`$ 已在另外三者的总和中。将这一界代入 (16) 得
 
 ```math
- d_i\le 4T+\sum_{\substack{a,b\in e\\a\ne b}}\operatorname{tr}(P_aP_b).
+ d_i\le 4T+\sum_{\substack{a,b\in e\\a\ne b}}\mathrm{tr}(P_aP_b).
 ```
 
 对各行各位置求和。每个有序点对只在一行中，行数不超过 $`n^2`$，故
@@ -1155,7 +1157,7 @@ $`-v(w)\le\max_{i<l}\max(0,-v(a_i))`$。求和给出 $`\widehat h(w)\le\sum_i\wi
 现在说明如何使每条行预先有两对跨距大。任意四个横坐标可通过重排或反号满足
 
 ```math
- a<b,\qquad b-a\le c-b,\qquad c-a\le |d-b|.
+ a < b,\qquad b-a\le c-b,\qquad c-a\le |d-b|.
 ```
 
 确实，取四点中最短的相邻间隔作 $`ab`$。若在端部，向内取后两点；若在中间，则把余下两个间隔中较短的一端指向 $`c`$。统一反号选择损失至多一半。
@@ -1282,7 +1284,7 @@ $`p=(s,t)`$， $`u_x(p)=xs+t`$。
 对任意位置利普希茨函数 $`f`$，有
 
 ```math
- \left|\int f\,d(\mu-dp)\right|\le C\,\operatorname{Lip}(f)\,l . \qquad\text{(23)}
+ \left|\int f\,d(\mu-dp)\right|\le C\,\mathrm{Lip}(f)\,l . \qquad\text{(23)}
 ```
 
 
@@ -1392,7 +1394,7 @@ $`\mu(B_\infty(z,h/3))\ll h^2`$。沿四条边用 $`O(1/h)`$ 个这样的方格�
 
 ```math
  \sum_{U\text{ 第 }k\text{ 层}}\Delta_U^2
- \le 8\cdot4^{-k}\sum_{j<k} b^{(j)}
+ \le 8\cdot4^{-k}\sum_{j < k} b^{(j)}
  \le 8\cdot 3^{-k} l_n^2. \qquad\text{(28)}
 ```
 
@@ -1492,7 +1494,7 @@ $`T(Q_0)=\sum_{U\subseteq Q_0,h_U\ge k}e_U\le\epsilon h_{Q_0}`$。
 
 第二、三原因引起的停止格总质量为 $`O_{\tau,b_*}(\epsilon h_{Q_0})`$。第三原因用停止子树互不交直接求和；第二原因把 $`h_Q\|F_Q-F_{Q_0}\|^2`$ 沿停止树望远镜求和，其值恰为未停止格的 $`e_Q`$ 总和，至多 $`T(Q_0)`$。
 
-为看清 (30) 为什么足够，本文把最后的凸性估计写成相对熵形式。给停止格赋概率 $`p_Q=h_Q/h_{Q_0}`$，相应面积概率 $`a_Q=4^{-\operatorname{depth} Q}`$。沿树把对数拆开，记 $`t_U=h_U/h_Q`$，就有
+为看清 (30) 为什么足够，本文把最后的凸性估计写成相对熵形式。给停止格赋概率 $`p_Q=h_Q/h_{Q_0}`$，相应面积概率 $`a_Q=4^{-\mathrm{depth}\,Q}`$。沿树把对数拆开，记 $`t_U=h_U/h_Q`$，就有
 
 ```math
  \sum_{\text{停止}}p_Q\log(p_Q/a_Q)
@@ -1758,7 +1760,7 @@ $`P_i f(P_j)-P_j f(P_i)`$ 的最小坐标阶恰为 $`g_v(i,j)`$：一边由展�
 故在 $`P`$ 上严格正，在 $`N`$ 上非正。令 $`T(t)`$ 为全体 $`A`$ 中 $`F<t`$ 的比例，置 $`\Delta=T(F(B))-T(F(A))`$。对独立均匀的 $`A,B`$，
 
 ```math
- \Pr\{F(A)<F(B),\ \Delta<\kappa\}\le\kappa .
+ \Pr\{F(A) < F(B),\ \Delta<\kappa\}\le\kappa .
 ```
 
 固定 $`B`$ 后，若事件非空，取其中最小的 $`F(A)`$，相应半开区间恰把事件内所有 $`A`$ 包住，而其质量小于 $`\kappa`$。
